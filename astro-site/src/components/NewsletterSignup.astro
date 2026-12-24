@@ -1,0 +1,79 @@
+---
+---
+
+<section class="newsletter-card reveal" aria-labelledby="newsletter-title">
+  <div class="newsletter-copy">
+    <p class="newsletter-label mono">Signal / dispatches</p>
+    <h2 id="newsletter-title">Get new work by email</h2>
+    <p>Occasional notes on data, journalism, research and open-source projects. The newsletter is sent manually; the website RSS feed remains independent.</p>
+  </div>
+  <div class="newsletter-actions">
+    <div class="kit-form" aria-label="Newsletter signup">
+      <script async data-uid="e00ec1e1bf" src="https://kairos-9.kit.com/e00ec1e1bf/index.js"></script>
+    </div>
+    <a class="newsletter-rss mono" href="/rss.xml">Or subscribe with RSS →</a>
+  </div>
+</section>
+
+<style>
+  .newsletter-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2rem;
+    align-items: end;
+    padding: 1.5rem;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--signal-primary);
+    background: var(--canvas-raised);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .newsletter-label {
+    margin-bottom: 0.5rem;
+    color: var(--signal-primary);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .newsletter-card h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.35rem;
+  }
+
+  .newsletter-card p:not(.newsletter-label) {
+    max-width: 42rem;
+    margin: 0;
+    color: var(--ink-secondary);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .newsletter-actions {
+    display: flex;
+    min-width: 13rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .kit-form {
+    min-width: 13rem;
+  }
+
+  .kit-form :global(form) {
+    margin: 0;
+  }
+
+  .newsletter-rss {
+    font-size: 0.72rem;
+    color: var(--ink-secondary);
+  }
+
+  @media screen and (max-width: 700px) {
+    .newsletter-card {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+  }
+</style>

@@ -32,6 +32,12 @@ const navItems = [
           <a href={item.href}>{item.label}</a>
         </li>
       ))}
+      <li class="nav-item nav-item--rss">
+        <a href="/rss.xml" aria-label="Subscribe to the RSS feed" title="RSS feed">
+          <svg class="rss-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a14 14 0 0 1 14 14M5 12a7 7 0 0 1 7 7M6 19h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span>RSS</span>
+        </a>
+      </li>
       <li class="nav-item nav-item--external">
         <a href="https://github.com/belisards" target="_blank" rel="noopener">GitHub &#x2197;</a>
       </li>

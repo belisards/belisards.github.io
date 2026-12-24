@@ -97,6 +97,21 @@
   color: var(--ink-secondary);
 }
 
+.nav-item--rss a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.rss-icon {
+  width: 0.9rem;
+  height: 0.9rem;
+}
+
+.nav-item--rss a:hover {
+  color: var(--signal-warm);
+}
+
 .nav-item--external a::after {
   display: none !important;
 }

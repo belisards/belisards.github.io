@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { loadYaml } from '../lib/data';
 
 const contact = loadYaml('contact.yml');
@@ -30,6 +31,8 @@ const contact = loadYaml('contact.yml');
           Or drop a line at <strong>{contact.email}</strong>
         </p>
       </div>
+
+      <NewsletterSignup />
 
     </div>
   </div>

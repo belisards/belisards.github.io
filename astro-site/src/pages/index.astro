@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { loadHero, loadFeed, formatPostDate } from '../lib/data';
 
 const hero = loadHero();
@@ -114,6 +115,10 @@ const typeLabel: Record<string, string> = { blog: 'Blog', academic: 'Paper', jou
       </ol>
     </div>
   </section>
+
+  <div class="homepage-newsletter page-wrapper">
+    <NewsletterSignup />
+  </div>
 
   <!-- ========== NAVIGATION PANELS — 2x2 Grid ========== -->
   <section class="panels">
